@@ -427,6 +427,8 @@ FodyWeavers.xsd
 
 # Python cache
 __pycache__/
+rjson/json/mods-compat.json
+rjson/json/mods-incompat.json
 *.pyc
 
 # Virtual environments

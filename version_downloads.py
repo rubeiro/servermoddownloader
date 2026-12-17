@@ -82,7 +82,6 @@ class ModManager:
         print("Success!")
         input("[Enter to continue]")
     
-    
     def edit(self):
         clear()
         self.version = input(f"Version (curr. {self.version}): ")
@@ -93,12 +92,13 @@ class ModManager:
         while True:
             clear()
             print(f"[Main Menu]  [Ver: {self.version}]  [Loader: {self.loader}]")
-            print("\t[1] - Update Compatability\n\t[2] - Display all mods\n\t[3] - Download compatible mods\n\n\t[4] - Change settings")
+            print("\t[1] - Update Compatability\n\t[2] - Display all mods\n\t[3] - Download compatible mods\n\n\t[4] - Change settings\n\t[5] - Quit")
             match int(input("> ")):
                 case 1: self.update_compatibility()
                 case 2: self.display_mods()
                 case 3: self.download_mods()
                 case 4: self.edit()
+                case 5: quit()
                 case _: print("Invalid")
 
 manager = ModManager()
