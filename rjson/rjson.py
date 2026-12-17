@@ -45,3 +45,6 @@ class store:
         except FileNotFoundError or json.JSONDecodeError as e:
             logger.log(level=logging.WARNING, msg=e, exc_info=True)
             return {}
+    def exists(self) -> bool:
+        """Checks if the json file exists."""
+        return Path(f"{jbase/self.filename}.json").exists()

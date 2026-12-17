@@ -9,7 +9,6 @@ import webbrowser
 compat_store = rjson.store("mods-compat")
 incompat_store = rjson.store("mods-incompat")
 misc_store = rjson.store("mods-settings")
-versions_store = rjson.store("mods-versions")
 
 target_version = "26.3"
 target_loader = "fabric"
@@ -21,6 +20,10 @@ def clear():
 
 class ModManager:
     def __init__(self):
+        if not compat_store.exists(): compat_store.save({"mods":[]})
+        if not incompat_store.exists(): incompat_store.save({"mods":[]})
+        if not misc_store.exists(): misc_store.save({"loader": "fabric","version": "26.4"})
+        
         self.compatible = compat_store.load()["mods"]
         self.incompatible = incompat_store.load()["mods"]
         self.version = misc_store.load()["version"]
