@@ -429,6 +429,7 @@ FodyWeavers.xsd
 __pycache__/
 rjson/json/mods-compat.json
 rjson/json/mods-incompat.json
+rjson/log/rjson.log
 *.pyc
 
 # Virtual environments

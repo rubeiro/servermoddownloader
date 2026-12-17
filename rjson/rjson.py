@@ -4,7 +4,9 @@ import json, logging
 base = Path(__file__).parent
 jbase = base/"json"
 
-log_file = base/"log"/"rjson.log"
+log_folder = base/"log"
+log_folder.mkdir(parents=True, exist_ok=True)
+log_file = log_folder/"rjson.log"
 logging.basicConfig(filename=log_file, level=logging.INFO)
 logger = logging.getLogger(__name__)
 
@@ -14,7 +16,7 @@ def clear_file():
 
 class store:
     """Simplified JSON datastore module"""
-    def __init__(self, filename:str, clear_log:bool=False) -> None:
+    def __init__(self, filename:str, clear_log:bool=True) -> None:
         self.filename = filename
         if clear_log:
             clear_file()
