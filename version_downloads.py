@@ -75,6 +75,9 @@ class ModManager:
             response.raise_for_status()
             version = response.json()
             webbrowser.open(version[0]["files"][0]["url"])
+            print(f"Downloading {project["slug"]}")
+        print("Success!")
+        input("[Enter to continue]")
     
     
     def edit(self):
@@ -94,8 +97,6 @@ class ModManager:
                 case 3: self.download_mods()
                 case 4: self.edit()
                 case _: print("Invalid")
-
-versions_store.load()
 
 manager = ModManager()
 manager.menu()
