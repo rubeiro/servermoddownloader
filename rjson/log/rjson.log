@@ -1,0 +1,408 @@
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/dsjnfds.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 42, in load
+    with open(f"{jbase}/{filename}.json", "r") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/dsjnfds.json'
+WARNING:rjson.rjson:
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 34, in save
+    if type(d) != dict: raise TypeError
+                        ^^^^^^^^^^^^^^^
+TypeError
+WARNING:rjson.rjson:object is not iterable
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 34, in save
+    d = dict(d)
+TypeError: object is not iterable
+Cannot convert dictionary update sequence element #0 to a sequence
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/rubeiro/Documents/cs/a-level/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/rubeiro/Documents/cs/a-level/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:object is not iterable
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/a-level/1_programming/poker/rjson/rjson.py", line 34, in save
+    d = dict(d)
+TypeError: object is not iterable
+Cannot convert dictionary update sequence element #0 to a sequence
+WARNING:rjson.rjson:object is not iterable
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/a-level/1_programming/poker/rjson/rjson.py", line 34, in save
+    d = dict(d)
+TypeError: object is not iterable
+Cannot convert dictionary update sequence element #0 to a sequence
+WARNING:rjson.rjson:object is not iterable
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/poker/rjson/rjson.py", line 34, in save
+    d = dict(d)
+TypeError: object is not iterable
+Cannot convert dictionary update sequence element #0 to a sequence
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/davs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/davs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/davs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/run/user/1000/kio-fuse-JriEAs/webdavs/files.rubeiro.online/Ruben/docs/cs/1_alevel/1_programming/rjson/json/draughts-save.json'
+WARNING:rjson.rjson:[Errno 2] No such file or directory: '/home/ruben/Documents/compsci/1_alevel/1_programming/rjson/json/draughts-save.json'
+Traceback (most recent call last):
+  File "/home/ruben/Documents/compsci/1_alevel/1_programming/rjson/rjson.py", line 43, in load
+    with open(f"{jbase/self.filename}.json", "r", encoding="utf-8") as file:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/home/ruben/Documents/compsci/1_alevel/1_programming/rjson/json/draughts-save.json'

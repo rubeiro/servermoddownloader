@@ -1,0 +1,2089 @@
+{
+    "mods": [
+        [
+            {
+                "game_versions": [
+                    "1.14",
+                    "1.14.1",
+                    "1.14.2",
+                    "1.14.3",
+                    "1.14.4",
+                    "1.15",
+                    "1.15.1",
+                    "1.15.2",
+                    "1.16",
+                    "1.16.1",
+                    "1.16.2",
+                    "1.16.3",
+                    "1.16.4",
+                    "1.16.5",
+                    "1.17",
+                    "1.17.1",
+                    "1.18",
+                    "1.18.1",
+                    "1.18.2",
+                    "1.19",
+                    "1.19.1",
+                    "1.19.2",
+                    "1.19.3",
+                    "1.19.4",
+                    "1.20",
+                    "1.20.1",
+                    "1.20.2",
+                    "1.20.3",
+                    "1.20.4",
+                    "1.20.5",
+                    "1.20.6",
+                    "1.21",
+                    "1.21.1",
+                    "1.21.2",
+                    "1.21.3",
+                    "1.21.4",
+                    "1.21.5",
+                    "1.21.6",
+                    "1.21.7",
+                    "1.21.8",
+                    "1.21.9",
+                    "1.21.10",
+                    "1.21.11",
+                    "26.1",
+                    "26.1.1",
+                    "26.1.2",
+                    "26.2",
+                    "26.3",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server",
+                "id": "5gm6MHc3",
+                "project_id": "Ha28R6CL",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "Fabric Language Kotlin 1.14.4+kotlin.2.5.0",
+                "version_number": "1.14.4+kotlin.2.5.0",
+                "changelog": "- Bump version (modmuss)\n- Revert \"Closes #176 (#182)\" (#200) (modmuss)\n- Bump version (modmuss)\n- Closes #176 (#182) (Cat Core)\n- Update versions (#196) (github-actions[bot], github-actions)\n- chore: modern kotlin java targetting (#199) (Dae Cole)\n- Update readme (github-actions)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-02T13:36:17.580590Z",
+                "downloads": 1610183,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "CNDflnaS",
+                        "hashes": {
+                            "sha512": "abba59557a24f1a8d01d5d34106bea4ab3af5e20a3329ca09ec838247105eacdcadf8c6bbf8c94a7849623df6b28efab17dd6fbe3729a57c83af982db6e9aac7",
+                            "sha1": "0f6486d270a42d8004139b593fee2367756a3b2b"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Ha28R6CL/versions/5gm6MHc3/fabric-language-kotlin-1.14.4%2Bkotlin.2.5.0.jar",
+                        "filename": "fabric-language-kotlin-1.14.4+kotlin.2.5.0.jar",
+                        "primary": true,
+                        "size": 8344584,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "4bDGEtmW",
+                "project_id": "i5ZtmNIW",
+                "author_id": "xLmCO5uS",
+                "featured": false,
+                "name": "26.4-1.0.1.91-beta",
+                "version_number": "26.4-1.0.1.91-beta",
+                "changelog": "No changelog was specified.",
+                "changelog_url": null,
+                "date_published": "2026-12-14T10:04:34.044894Z",
+                "downloads": 25,
+                "version_type": "beta",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "KRTa0tRh",
+                        "hashes": {
+                            "sha512": "13e2c53dbbab7a8b9378b98b5c87e09308b73bf2051840db9bfdfe28409ecf5a0d7cf3e4952f3fb9f518d77ffa1d1f276cf276016e08494235e9c95255c9466f",
+                            "sha1": "abcad1e7c1ab9d158221b6f38b67dbe149503f18"
+                        },
+                        "url": "https://cdn.modrinth.com/data/i5ZtmNIW/versions/4bDGEtmW/bluemapsignmarkers-26.4-1.0.1.91-beta.jar",
+                        "filename": "bluemapsignmarkers-26.4-1.0.1.91-beta.jar",
+                        "primary": true,
+                        "size": 171660,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "swbUV1cr",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "PZOzT0BR",
+                "project_id": "i5ZtmNIW",
+                "author_id": "xLmCO5uS",
+                "featured": false,
+                "name": "26.4-1.0.1.90-alpha",
+                "version_number": "26.4-1.0.1.90-alpha",
+                "changelog": "No changelog was specified.",
+                "changelog_url": null,
+                "date_published": "2026-12-13T20:57:15.804651Z",
+                "downloads": 9,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "jBfJOorw",
+                        "hashes": {
+                            "sha512": "13e2c53dbbab7a8b9378b98b5c87e09308b73bf2051840db9bfdfe28409ecf5a0d7cf3e4952f3fb9f518d77ffa1d1f276cf276016e08494235e9c95255c9466f",
+                            "sha1": "abcad1e7c1ab9d158221b6f38b67dbe149503f18"
+                        },
+                        "url": "https://cdn.modrinth.com/data/i5ZtmNIW/versions/PZOzT0BR/bluemapsignmarkers-26.4-1.0.1.90-alpha.jar",
+                        "filename": "bluemapsignmarkers-26.4-1.0.1.90-alpha.jar",
+                        "primary": true,
+                        "size": 171660,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "swbUV1cr",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only_client_optional",
+                "id": "2OBXCS1e",
+                "project_id": "VSNURh3q",
+                "author_id": "KdStZyTU",
+                "featured": false,
+                "name": "0.4.2-alpha.0.159 devbuild for 26.4",
+                "version_number": "0.4.2-alpha.0.159+26.4",
+                "changelog": "This version is uploaded automatically by GitHub Actions.  \n\nChangelog:  \n- [26515dae](https://github.com/RelativityMC/C2ME-fabric/commit/26515dae26d9faf9f3f768efd3ec4833bf0e6482) build: 26.4 - ishland  \n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T18:55:41.864773Z",
+                "downloads": 138550,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "kT3qHHfJ",
+                        "hashes": {
+                            "sha512": "cd15c4396b1b947ce2979df2f17afee6fa7e40135ceb8268451b20bfd46432a4736860865da166a7acca41f234b1fe77016a2ff9d177124e54586791487dc4ae",
+                            "sha1": "61a0b28c5e10d97d7132c3d527c2757e9ea6a8af"
+                        },
+                        "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/2OBXCS1e/c2me-fabric-mc26.4-0.4.2-alpha.0.159.jar",
+                        "filename": "c2me-fabric-mc26.4-0.4.2-alpha.0.159.jar",
+                        "primary": true,
+                        "size": 4691705,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4-rc-2",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only_client_optional",
+                "id": "JwROHMlz",
+                "project_id": "VSNURh3q",
+                "author_id": "KdStZyTU",
+                "featured": false,
+                "name": "0.4.2-alpha.0.157 devbuild for 26.4-rc-2",
+                "version_number": "0.4.2-alpha.0.157+26.4-rc-2",
+                "changelog": "This version is uploaded automatically by GitHub Actions.  \n\nChangelog:  \n- [b4c278e8](https://github.com/RelativityMC/C2ME-fabric/commit/b4c278e80218eb01440afa576625a1cf6b7009bf) build: 26.4-rc-2 - ishland  \n",
+                "changelog_url": null,
+                "date_published": "2026-12-07T16:55:57.380082Z",
+                "downloads": 2468,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "aFV6IUpd",
+                        "hashes": {
+                            "sha512": "a2bbb25eccbca0d2aae9e963d7a75eda2604a4efd7c939784a874e4efcfc1baca5cb52b03191f471844cb8e0674745ded15211a542694844d26e438106cf683e",
+                            "sha1": "7a27259a18003bb3d36b6362d3234238515fb802"
+                        },
+                        "url": "https://cdn.modrinth.com/data/VSNURh3q/versions/JwROHMlz/c2me-fabric-mc26.4-rc-2-0.4.2-alpha.0.157.jar",
+                        "filename": "c2me-fabric-mc26.4-rc-2-0.4.2-alpha.0.157.jar",
+                        "primary": true,
+                        "size": 4692105,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "dedicated_server_only",
+                "id": "kqgYaLXz",
+                "project_id": "swbUV1cr",
+                "author_id": "5x96R9Op",
+                "featured": false,
+                "name": "5.31-fabric",
+                "version_number": "5.31-fabric",
+                "changelog": "### Highlights / Notes\nMinecraft 26.4 support!  \nBlueMap now supports Minecraft 26.4 on Paper, Spigot, Fabric, NeoForge and Sponge.  \n**Forge is not ready for 26.4 yet**, support will follow in a later update.\n\n**Fabric:** BlueMap now uses the permission-API that is built into fabric-api instead of lucko's fabric-permissions-api.  \n-> If you use a permission-mod, make sure it supports the fabric-api permissions. (LuckPerms supports it)\n\n### Upgrading from 5.30\n- Replace the `bluemap.jar`-file with the new one\n- Delete your [`<webroot>/index.html`](<https://bluemap.bluecolored.de/wiki/getting-started/Installation.html#the-webroot>) to make bluemap update the webapp\n\n### Changelog since 5.30\n- Added support for Minecraft 26.4 on Paper, Spigot, Fabric, NeoForge and Sponge\n- Switched the Fabric version from lucko's fabric-permissions-api to the permission-API of fabric-api\n- Updated a bunch of libraries and dependencies\n- Fixed the mouse-pointer lock of the free-flight mode not working in Chromium-based browsers\n\n### Full Changelog\nhttps://github.com/BlueMap-Minecraft/BlueMap/releases/tag/v5.31\n",
+                "changelog_url": null,
+                "date_published": "2026-12-09T12:29:46.170816Z",
+                "downloads": 1097,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "vQ4f0sFB",
+                        "hashes": {
+                            "sha1": "c99958d5394c8fef5d654265fb575312f424d6f7",
+                            "sha512": "a2960a4a127362665693cc9ab553ce06ef198ed5c4384c0421f4642850a493ab06d378a86071211e709b5a99c7554ece0477a8ce0a65707ef65da084cc9bb410"
+                        },
+                        "url": "https://cdn.modrinth.com/data/swbUV1cr/versions/kqgYaLXz/bluemap-5.31-fabric.jar",
+                        "filename": "bluemap-5.31-fabric.jar",
+                        "primary": true,
+                        "size": 7159466,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "bG5OkDVR",
+                "project_id": "qgWgCnzi",
+                "author_id": "IDmyPXIe",
+                "featured": false,
+                "name": "LazyAI 1.8.0",
+                "version_number": "1.8.0",
+                "changelog": "*   Improved mod performance\n*   Updated for 26.4\n*   \"Reworked\" mod internals\n*   Fixed an issue that caused newly placed chests to not be picked up\n*   Fixed an issue where distance scaling wouldn't apply immediately after changing the value\n*   Fixed an issue where farm animals didn't apply any pushing ever when on load",
+                "changelog_url": null,
+                "date_published": "2026-12-08T19:20:06.284877Z",
+                "downloads": 480,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "YtD0GxmI",
+                        "hashes": {
+                            "sha512": "d3ce235a0b5b78ccd4e4a7af9e491b937605ea57175ef34de20ae42bd28dd04a248f13ace64351af67069cbc9e5db0932447f7a82f929c4fcc59b9c7576d44b3",
+                            "sha1": "a46794a7ec2f13549be8f28ff29cf6a5b5f463e7"
+                        },
+                        "url": "https://cdn.modrinth.com/data/qgWgCnzi/versions/bG5OkDVR/lazy-ai-1.8.0.jar",
+                        "filename": "lazy-ai-1.8.0.jar",
+                        "primary": true,
+                        "size": 664334,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "mOgUt4GM",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.3",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "quilt"
+                ],
+                "environment": "server_only_client_optional",
+                "id": "rWxmPrGC",
+                "project_id": "cl223EMc",
+                "author_id": "3tNWgp1O",
+                "featured": false,
+                "name": "Cristel Lib 3.1.13",
+                "version_number": "fabric-26.3-3.1.13",
+                "changelog": "- hopefully fix performance issue when generating screens in big modpacks\r\n",
+                "changelog_url": null,
+                "date_published": "2026-09-19T14:48:25.657302Z",
+                "downloads": 199108,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "mTBa3oSu",
+                        "hashes": {
+                            "sha1": "9cc655e54a8e613ccacdd0e372e360067986174d",
+                            "sha512": "96198dfc067ce7003cad9b211286e58e36efcaa29729af3c09c643d3e8bd8a54e5814eb8d88680a38caf9e6328a541151b6c6b1bd9ac117d9c7278d93d6de88c"
+                        },
+                        "url": "https://cdn.modrinth.com/data/cl223EMc/versions/rWxmPrGC/cristellib-fabric-26.3-3.1.13.jar",
+                        "filename": "cristellib-fabric-26.3-3.1.13.jar",
+                        "primary": true,
+                        "size": 588323,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "9s6osm5g",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "Q8ZcShIa",
+                "project_id": "Ot5JFxuv",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-4.0",
+                "version_number": "26.4.0-4.0-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Added support for Curios, Trinkets and Accessories slots!</li><li>Added the /deathbackup view command and 'backupsCanOnlyBeLoadedOnce' config option.</li><li>The commands now work for other players and the console.</li><li>Loading a backup now asks for confirmation and can be undone.</li><li>Fixed the backup list order on Linux.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=death-backup\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=death-backup</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-12T11:29:14.317162Z",
+                "downloads": 77,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "Zrds7Bdf",
+                        "hashes": {
+                            "sha512": "b22f0ef537fbfb4342112c2c248e05e1703067b98c093d439f892df3ace49cd7d7f6d67a47322e22ad7189ad7116e500e39277e29982e353d52bcca9358d16dc",
+                            "sha1": "f54d238b0982b97e9633c95dab1ac4e880ba1e78"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Ot5JFxuv/versions/Q8ZcShIa/deathbackup-26.4.0-4.0.jar",
+                        "filename": "deathbackup-26.4.0-4.0.jar",
+                        "primary": true,
+                        "size": 65485,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "e0M1UDsY",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "WVNQWP0s",
+                "project_id": "Ot5JFxuv",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-3.7",
+                "version_number": "26.4.0-3.7-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Updated Death Backup to Minecraft version 26.4.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=death-backup\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=death-backup</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-11T04:19:37.446874Z",
+                "downloads": 189,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "R5twgbDT",
+                        "hashes": {
+                            "sha512": "9d0004f35fd50fe8db14acb440a6ea71f97775bb2d79a5e0a506ea071a9f1b4a47d00c8f17457aa7cf4ecbb975d002f2f86d4c68230717a898ef0a76b692c4b5",
+                            "sha1": "c1ad762033620df9a8d2df911b528ced250a2aec"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Ot5JFxuv/versions/WVNQWP0s/deathbackup-26.4.0-3.7.jar",
+                        "filename": "deathbackup-26.4.0-3.7.jar",
+                        "primary": true,
+                        "size": 52703,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "e0M1UDsY",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4.1-rc-1",
+                    "26.4",
+                    "26.4.1-rc-2",
+                    "26.4.1-rc-3",
+                    "26.4.1-rc-4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "KQPTsS3l",
+                "project_id": "P7dR8mSH",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "[26.4.1-rc-1] Fabric API 0.169.4+26.4.1",
+                "version_number": "0.169.4+26.4.1",
+                "changelog": "- Bump version (modmuss50)\n- skip PathfindingContextMixin lookup when LandPathTypeRegistry is empty (#5740) (Henry)\n- Validate custom suggestions early (#5739) (Patbox)\n- Add missing flurry music disc to c music disc tag (#5736) (TelepathicGrunt)\n- Do not use displayname for debug strings (#5732) (Drex)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-13T12:20:37.060118Z",
+                "downloads": 97357,
+                "version_type": "beta",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "R0bagMC6",
+                        "hashes": {
+                            "sha1": "c379e935b29226cbc2b2f60d9f9d025baaa2c52b",
+                            "sha512": "534972c48259444158da088a6fa6fea6e6dc94c65063465f95735f92c420a92bd5f8a8bf089ded1cbddb6f17075b1c4127d17a472b5104f4159123bf47fa2fab"
+                        },
+                        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/KQPTsS3l/fabric-api-0.169.4%2B26.4.1.jar",
+                        "filename": "fabric-api-0.169.4+26.4.1.jar",
+                        "primary": true,
+                        "size": 1839490,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "7GNp109z",
+                "project_id": "P7dR8mSH",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "[26.4] Fabric API 0.169.4+26.4",
+                "version_number": "0.169.4+26.4",
+                "changelog": "- Bump version (modmuss50)\n- skip PathfindingContextMixin lookup when LandPathTypeRegistry is empty (#5740) (Henry)\n- Validate custom suggestions early (#5739) (Patbox)\n- Add missing flurry music disc to c music disc tag (#5736) (TelepathicGrunt)\n- Do not use displayname for debug strings (#5732) (Drex)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-13T12:14:19.733344Z",
+                "downloads": 207018,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "JMKpjzbF",
+                        "hashes": {
+                            "sha1": "c2730283756428794d1f7c779139f44882f0bc78",
+                            "sha512": "2fedf0a73f9cee4470fd84c3e6b39413f0a04d84d7a490ea47670747fb026d42d58fae04dd45113ce86e4f6f22fa52bf850d999af68e4260d3df8bde6ddc7dbb"
+                        },
+                        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/7GNp109z/fabric-api-0.169.4%2B26.4.jar",
+                        "filename": "fabric-api-0.169.4+26.4.jar",
+                        "primary": true,
+                        "size": 1839181,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4.1-rc-1",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "s9L6Wwgj",
+                "project_id": "P7dR8mSH",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "[26.4.1-rc-1] Fabric API 0.169.3+26.4.1",
+                "version_number": "0.169.3+26.4.1",
+                "changelog": "Initial release",
+                "changelog_url": null,
+                "date_published": "2026-12-10T13:31:44.381505Z",
+                "downloads": 191979,
+                "version_type": "beta",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "BmFjKADO",
+                        "hashes": {
+                            "sha1": "c78fa309a80ee1b928fd17342a180045b8813752",
+                            "sha512": "52c7b3b5d2e330263b360bce39d0f58d3455791533c7cdc9c2a85fc788be95f5676d94adca997102656cb8d2eb71187ab46ea292f0ff95dba7302c8cc11c5280"
+                        },
+                        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/s9L6Wwgj/fabric-api-0.169.3%2B26.4.1.jar",
+                        "filename": "fabric-api-0.169.3+26.4.1.jar",
+                        "primary": true,
+                        "size": 1838714,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "QTMtwM7B",
+                "project_id": "P7dR8mSH",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "[26.4] Fabric API 0.169.3+26.4",
+                "version_number": "0.169.3+26.4",
+                "changelog": "- Bump version (modmuss50)\n- Fix disconnects on unknown serverbound play payloads (#5731) (modmuss)\n- Use more robusts injections for registry sync tracking. (#5729) (LambdAurora)\n- Fix ClassCastException when accessing COMMAND_SOURCE_STACK on a player (#5727) (Drex)\n- 26.4 (modmuss50)\n- 26.4-rc-2 (modmuss50)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-09T13:07:12.407783Z",
+                "downloads": 354948,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "gKJ0TNL7",
+                        "hashes": {
+                            "sha1": "ede5bb9554c0e693211e94fd600bc047c40cc0f4",
+                            "sha512": "4c9ff353ab454881448714bbbeceff68578822fb18455b6f2cd980ab43b3398b00a4bae06957c7f9bdc9ae3b800f27968530100f810eb194cb45cb32245b2f55"
+                        },
+                        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/QTMtwM7B/fabric-api-0.169.3%2B26.4.jar",
+                        "filename": "fabric-api-0.169.3+26.4.jar",
+                        "primary": true,
+                        "size": 1838436,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "6dNjdXKe",
+                "project_id": "P7dR8mSH",
+                "author_id": "JZA4dW8o",
+                "featured": false,
+                "name": "[26.4] Fabric API 0.169.2+26.4",
+                "version_number": "0.169.2+26.4",
+                "changelog": "- Bump version (modmuss50)\n- Fix class loading deadlock on `FluidStorage` and `CauldronFluidContent` (#5726) (D. Firmansyah)\n- Add missing Registry Sync dependency to Fabric Renderer API (#5725) (modmuss)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-07T14:34:10.006122Z",
+                "downloads": 99576,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "VyLKdjIp",
+                        "hashes": {
+                            "sha512": "50d2cff72a6ddeae4c29bf627a5725b9215325f375af92d5f8ce6e2fe1a19be5f4b446e40fefb0271f48e16faab28b10cb1504e9c8d4dbf46273512089a27035",
+                            "sha1": "76cd786b058279e8a8d40d1947d6f0adca03e577"
+                        },
+                        "url": "https://cdn.modrinth.com/data/P7dR8mSH/versions/6dNjdXKe/fabric-api-0.169.2%2B26.4.jar",
+                        "filename": "fabric-api-0.169.2+26.4.jar",
+                        "primary": true,
+                        "size": 1838438,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server",
+                "id": "Sfi1IoBO",
+                "project_id": "l6YH9Als",
+                "author_id": "iRtG8gdL",
+                "featured": true,
+                "name": "1.10.201 (Fabric 26.4)",
+                "version_number": "1.10.201-fabric",
+                "changelog": "This update brings the latest version of spark for Minecraft 26.4 to Modrinth. The full changelog can be viewed at https://spark.lucko.me/changelog.",
+                "changelog_url": null,
+                "date_published": "2026-12-08T21:24:15.518168Z",
+                "downloads": 40027,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "OFYYt3dU",
+                        "hashes": {
+                            "sha512": "8051d46698167b33b3d5ae1bb9441ef4f546654d89807236660ee6f72976700df5cbd2b4720d40b227e73a2cfb13b3158685556344d8037f80ba6a7720864789",
+                            "sha1": "113a3f9a7f205d0571cd53ee3c0fb40125164ff6"
+                        },
+                        "url": "https://cdn.modrinth.com/data/l6YH9Als/versions/Sfi1IoBO/spark-1.10.201-fabric.jar",
+                        "filename": "spark-1.10.201-fabric.jar",
+                        "primary": true,
+                        "size": 4940510,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "EqgLiOFw",
+                "project_id": "ghrZDhGW",
+                "author_id": "y7lI8CTm",
+                "featured": false,
+                "name": "[Fabric] SkinRestorer 2.11.1",
+                "version_number": "2.11.1+26.4-fabric",
+                "changelog": "### Fixed\n- Fixed skins applied with SkinShuffle being refreshed on join, which always failed and logged a warning\n- Fixed `/skin refresh` failing for skins applied with SkinShuffle\n- Fixed other mods looking up a player without a saved skin making that player count as having one (e.g. skipping the first join skin fetch)\n- Fixed a rare error when a player's skin was looked up while they were disconnecting\n- Fixed the broken Forge jars for 1.19.1\u20131.19.2 (crash on startup) and 1.19.3 (missing mod code)\n",
+                "changelog_url": null,
+                "date_published": "2026-12-10T16:41:33.499139Z",
+                "downloads": 3091,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "gtzbAded",
+                        "hashes": {
+                            "sha1": "3fcf86f9b538f0f43a008c68f4425d8bd612f6e5",
+                            "sha512": "fd243c860b1cd36f7acc414eb38c6b8ea1be57abd5293e1dcf2358937f852b8694906a661d6d7f654854c6e180447914c33153d653941c69a61ec796821c9f58"
+                        },
+                        "url": "https://cdn.modrinth.com/data/ghrZDhGW/versions/EqgLiOFw/skinrestorer-2.11.1%2B26.4-fabric.jar",
+                        "filename": "skinrestorer-2.11.1+26.4-fabric.jar",
+                        "primary": true,
+                        "size": 289288,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "2nI9XGAq",
+                "project_id": "fQEb0iXm",
+                "author_id": "y0WF9UR5",
+                "featured": false,
+                "name": "Krypton 0.3.3",
+                "version_number": "0.3.3",
+                "changelog": "* Update to Minecraft 26.4 (a previous release did not properly support replacing client-side natives, that is fixed now)",
+                "changelog_url": null,
+                "date_published": "2026-12-10T05:57:41.102958Z",
+                "downloads": 62259,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "oOgobumD",
+                        "hashes": {
+                            "sha1": "28d0467d0d09ef6be4ae06f7f168dc143143d578",
+                            "sha512": "bc716c934419c7aef55d5d421332cfa7714f371d56ccbf99924f7448e2c2948d43c959e2eb4fb76d4f1adea3e6838e46090f2ef0d5e32af7fddce16b8359c45f"
+                        },
+                        "url": "https://cdn.modrinth.com/data/fQEb0iXm/versions/2nI9XGAq/krypton-0.3.3.jar",
+                        "filename": "krypton-0.3.3.jar",
+                        "primary": true,
+                        "size": 273221,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.1",
+                    "26.1.1",
+                    "26.1.2",
+                    "26.2",
+                    "26.3",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server",
+                "id": "d5ddUdiB",
+                "project_id": "uXXizFIs",
+                "author_id": "cXzLZ8YY",
+                "featured": false,
+                "name": "ferritecore-9.0.0-fabric",
+                "version_number": "9.0.0-fabric",
+                "changelog": "- Update to Minecraft 26.1\n",
+                "changelog_url": null,
+                "date_published": "2026-03-24T18:31:50.491773Z",
+                "downloads": 19865439,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "pyYOOAkJ",
+                        "hashes": {
+                            "sha512": "d81fa97e11784c19d42f89c2f433831d007603dd7193cee45fa177e4a6a9c52b384b198586e04a0f7f63cd996fed713322578bde9a8db57e1188854ae5cbe584",
+                            "sha1": "eac76ff0f3753422c61b2c44487d0d195d88d4bc"
+                        },
+                        "url": "https://cdn.modrinth.com/data/uXXizFIs/versions/d5ddUdiB/ferritecore-9.0.0-fabric.jar",
+                        "filename": "ferritecore-9.0.0-fabric.jar",
+                        "primary": true,
+                        "size": 72677,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "FFM7lJli",
+                "project_id": "9s6osm5g",
+                "author_id": "1Hsaf75m",
+                "featured": false,
+                "name": "[Fabric 26.4] v26.4.173",
+                "version_number": "26.4.173+fabric",
+                "changelog": "",
+                "changelog_url": null,
+                "date_published": "2026-12-13T10:41:50.304597Z",
+                "downloads": 110427,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "JMWs9yAB",
+                        "hashes": {
+                            "sha512": "8531e02454f7385ed74e94045ec4e67752d229d28e6486c0b4a51b37a2acb61394427fef2613772212f0fbdb8b10d5822fc96d8c7d7ca72cffee3f9f46a6c4a1",
+                            "sha1": "44656f1ca921a2847c18b8e4ae09cd5f6372b4c3"
+                        },
+                        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/FFM7lJli/cloth-config-fabric-26.4.173.jar",
+                        "filename": "cloth-config-fabric-26.4.173.jar",
+                        "primary": true,
+                        "size": 1134145,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "k4CorR1W",
+                "project_id": "9s6osm5g",
+                "author_id": "1Hsaf75m",
+                "featured": false,
+                "name": "[Fabric 26.4] v26.4.162",
+                "version_number": "26.4.162+fabric",
+                "changelog": "",
+                "changelog_url": null,
+                "date_published": "2026-12-09T08:19:31.708549Z",
+                "downloads": 267074,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "sCoAUaGt",
+                        "hashes": {
+                            "sha512": "6a44e638303add99f52b8ad0763d0d965cc1f16080b8abbcc37c6fd372624150240452a6eb6ba48af75aa70f920f46fd0a4ff5e4bbc97b603d7dd38619313f9a",
+                            "sha1": "1d8a9fba8293c7767d1e24ed8e99a02ecd19d821"
+                        },
+                        "url": "https://cdn.modrinth.com/data/9s6osm5g/versions/k4CorR1W/cloth-config-fabric-26.4.162.jar",
+                        "filename": "cloth-config-fabric-26.4.162.jar",
+                        "primary": true,
+                        "size": 1133306,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "aBNZtioy",
+                "project_id": "Oo4rJCDP",
+                "author_id": "g9JFBPBn",
+                "featured": false,
+                "name": "Unloaded Activity v0.8.0-SNAPSHOT.3+mc26.4-26.4.1",
+                "version_number": "0.8.0-SNAPSHOT.3+mc26.4-26.4.1",
+                "changelog": "- Added support for 26.4 and the icicle block\n- New command `/unloadedactivity chunk_info` for getting debug info about a certain chunk\n- Fix compatibility with newer Lithium versions\n- Fix error logs from azalea blocks\n- Improved datapack structure",
+                "changelog_url": null,
+                "date_published": "2026-12-13T20:32:23.038636Z",
+                "downloads": 93,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "iHMvrJj5",
+                        "hashes": {
+                            "sha1": "1d007736a149a0c9930f22a91b69965d035184e0",
+                            "sha512": "bad7813cd46f2a83a98d88860eca945276265a923d464f8e89ce7643f251a30c70eae88af71e078c31e95af078cd296f2782c34afe1b9f70571f998935b55a6a"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Oo4rJCDP/versions/aBNZtioy/unloadedactivity-0.8.0-SNAPSHOT.3%2Bmc26.4-26.4.1.jar",
+                        "filename": "unloadedactivity-0.8.0-SNAPSHOT.3+mc26.4-26.4.1.jar",
+                        "primary": true,
+                        "size": 899044,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "2ZZwxbRN",
+                "project_id": "4WWQxlQP",
+                "author_id": "M6QxQqoY",
+                "featured": false,
+                "name": "ServerCore Fabric 1.6.0+26.4",
+                "version_number": "1.6.0+26.4",
+                "changelog": "### Added\n\n- Added support for 26.4\n- Added `lobotomized` entity tag to force lobotomize villagers (`/tag`) .\n\n### Changed\n\n- Due to vanilla command changes, permission checks were rewritten to use native vanilla permissions. Permission node checks might not work properly if your permission manager does not support this yet. LuckPerms Fabric supports it.\n\n### Fixed\n\n- Fixed inconsistencies in inactive tick behaviors for mob aging.\n\n### Removed\n\n- Removed the `fast-biome-lookups` optimization, as it is made redundant by vanilla changes.\n- Removed legacy `skip-non-immune` activation range config option. You should never want to turn this on in the first place, even Paper removes it.\n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T21:05:34.841631Z",
+                "downloads": 61676,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "pUHr5KHd",
+                        "hashes": {
+                            "sha1": "e21b24da94c162aba5ca944ea81f34b4ff08005a",
+                            "sha512": "342cb7acf5784e395edb756779308a0b9a6a17a4fdd8f7572a5a611492264ad26069de6abcca506aa09983f12274f9cc39db242ffb4b63e5aec435c64d48b069"
+                        },
+                        "url": "https://cdn.modrinth.com/data/4WWQxlQP/versions/2ZZwxbRN/servercore-fabric-1.6.0%2B26.4.jar",
+                        "filename": "servercore-fabric-1.6.0+26.4.jar",
+                        "primary": true,
+                        "size": 890009,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "O14t404P",
+                "project_id": "JrvR9OHr",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-7.5",
+                "version_number": "26.4.0-7.5-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Updated Double Doors to Minecraft version 26.4.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=double-doors\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=double-doors</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-11T04:04:22.455964Z",
+                "downloads": 3581,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "gjR0AUvm",
+                        "hashes": {
+                            "sha512": "c6130f7412f1a8113857d471f77d7d98d75702a2ec0f913bac7ade2a5a088cb9036cac2e55e99a3eeb236f73ff05fcaba0017c9dadc19d4464871bf882373779",
+                            "sha1": "7a2761c2b346e5ecf608e4904f7376f8566519c2"
+                        },
+                        "url": "https://cdn.modrinth.com/data/JrvR9OHr/versions/O14t404P/doubledoors-26.4.0-7.5.jar",
+                        "filename": "doubledoors-26.4.0-7.5.jar",
+                        "primary": true,
+                        "size": 71490,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "e0M1UDsY",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "cSlW8mXC",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-9.1",
+                "version_number": "26.4.0-9.1-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Added slider support for number options in the config screen.</li><li>Added faint alternating row colours to the config screen.</li><li>Added distance functions for dependent mods that work with Sable ships.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-16T12:08:54.056588Z",
+                "downloads": 5671,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "k0N0klZF",
+                        "hashes": {
+                            "sha1": "4bc8817e44597db407ebc00adf7cc28e8e6b6a0c",
+                            "sha512": "09ed519f3d9a437c1578f1e106cbaa5ad6d136d833068c9fe4d9bb3959d2c46acd425794f1df5043689941afba9e325f0b591023e1a638aa8b07fcfa1f56264f"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/cSlW8mXC/collective-26.4.0-9.1.jar",
+                        "filename": "collective-26.4.0-9.1.jar",
+                        "primary": true,
+                        "size": 1819243,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "wwQHFRM6",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-9.0",
+                "version_number": "26.4.0-9.0-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>We've reached version 9.0! I took some time to clean up the backend code.</li><li>Refactored the source code to use camelCase everywhere, no functional changes.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-15T22:29:10.964540Z",
+                "downloads": 7393,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "TmU9Q76h",
+                        "hashes": {
+                            "sha1": "88604edf6c67f26231176911aaf3a81765c86779",
+                            "sha512": "4bde94705f35c49e6228722ab22b0fc6794d10bb6bba1c411bbcf7afe7334db029fb347f7ccc4fe4832d44bd60129d64c8be80db3f78a78b171fcc07743c5ec7"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/wwQHFRM6/collective-26.4.0-9.0.jar",
+                        "filename": "collective-26.4.0-9.0.jar",
+                        "primary": true,
+                        "size": 1809976,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "7sKlUNpB",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.99",
+                "version_number": "26.4.0-8.99-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>(Fabric) Fixed some issues with the mixin that modifies damage.</li><li>Added Areas translation keys.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-14T20:47:27.371129Z",
+                "downloads": 15685,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "pBD8yH9K",
+                        "hashes": {
+                            "sha1": "751690b337ff72288d9f40da2eeb128b1fc76fbf",
+                            "sha512": "6d0aeb6b01e4a0f30320492627908ea3f58778384679dd98fc44e70dd4e0f51ba68549ea918fe1bf9934834f33d202dea3767d4e584c6d95a25b3a33bc37c04c"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/7sKlUNpB/collective-26.4.0-8.99.jar",
+                        "filename": "collective-26.4.0-8.99.jar",
+                        "primary": true,
+                        "size": 1810191,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "kbkqMrEt",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.98",
+                "version_number": "26.4.0-8.98-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Added compatibility functions for dependent mods to add map waypoints.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-14T10:50:26.268322Z",
+                "downloads": 4602,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "C0RqwAlj",
+                        "hashes": {
+                            "sha1": "b25d8f11a70fd15038b448727745694357daa319",
+                            "sha512": "13db3ce3bcea96a8f85a372f76040a6826788a7790ed7d803241b837ec2499ed17887cc910b65390b8f42f5b31b85656b713ae8e6d14409b8544249e45da06de"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/kbkqMrEt/collective-26.4.0-8.98.jar",
+                        "filename": "collective-26.4.0-8.98.jar",
+                        "primary": true,
+                        "size": 1810055,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "RHxU1CWH",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.97",
+                "version_number": "26.4.0-8.97-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Added a function to get readable entity names.</li><li>Added functions to check pet owners and actions from popular pet mods.</li><li>(Fabric) Fixed natural spawn checks using an incorrect mob position.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-13T15:36:09.767661Z",
+                "downloads": 12158,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "QSbPUE01",
+                        "hashes": {
+                            "sha1": "37a0c0dca887f8de93572fbea06ecabd1b4aed99",
+                            "sha512": "44d402d60a35f3db33de7dffb48369c562f880fc2a6c508247f8e20e9ef762a2a9afddab0b5fbbdcf758464185917d304621358c18c141ae2f6e0fdc638530aa"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/RHxU1CWH/collective-26.4.0-8.97.jar",
+                        "filename": "collective-26.4.0-8.97.jar",
+                        "primary": true,
+                        "size": 1786843,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "wcRs9l06",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.96",
+                "version_number": "26.4.0-8.96-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Fixed older saved gear losing its enchantments and names.</li><li>Fixed modded equipment slot items being duplicated when restored via commands.</li><li>Sorted the translation file correctly.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-12T15:41:40.540060Z",
+                "downloads": 17767,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "CoMpXeAI",
+                        "hashes": {
+                            "sha512": "164cf1a808a008331eb2bbe906e8d76f201a1bcb043a0b85f917d98dd04cfec654e34a86128dff2ee9b1feb49b6749e3c3b5ecbf5c8368f0401961d9608541fc",
+                            "sha1": "b406b54a082ed2f5352a6114da6b6fdc667bdd31"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/wcRs9l06/collective-26.4.0-8.96.jar",
+                        "filename": "collective-26.4.0-8.96.jar",
+                        "primary": true,
+                        "size": 1758909,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "XgFNWvEu",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.95",
+                "version_number": "26.4.0-8.95-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Added functions for easier compatibility with modded equipment slots.</li><li>Added Death Backup translations.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-12T11:24:12.670707Z",
+                "downloads": 2581,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "IAvm7JA4",
+                        "hashes": {
+                            "sha512": "92a2359998cd1286ffb2c21ddb635fd5608f313c41e20f94f582ef07591e4aa05d056e98b249f81f436aef912692199933cc3badf7b67bad187c274c58e69e2d",
+                            "sha1": "d7f48b46900614863b6891a0efe8a05ca290e6bb"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/XgFNWvEu/collective-26.4.0-8.95.jar",
+                        "filename": "collective-26.4.0-8.95.jar",
+                        "primary": true,
+                        "size": 1757196,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "LzbOVn2Z",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.94",
+                "version_number": "26.4.0-8.94-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Fixed missing growth particles on crops grown via Collective's functions.</li><li>(Fabric) Fixed the command callback for dependent mods not firing.</li><li>(1.20.1 Fabric) Fixed the dimension change callback not firing on teleports.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-11T23:05:04.142165Z",
+                "downloads": 11116,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "rfb9weO9",
+                        "hashes": {
+                            "sha1": "6ffd29f6a57ee87ba9fd23a90a061d4dbb4f4afd",
+                            "sha512": "0940534a703973268c4bcac2b37e7e35d643744f966c2f2017019168727c2448b4107c44aecf2b006e1cdf5017332439c93f5344de82f5adbe83cfba1c68524c"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/LzbOVn2Z/collective-26.4.0-8.94.jar",
+                        "filename": "collective-26.4.0-8.94.jar",
+                        "primary": true,
+                        "size": 1734873,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "FZqxBTST",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.93",
+                "version_number": "26.4.0-8.93-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>(26.4) Fixed an error when searching for biomes in the Nether.</li><li>(26.4 Forge) Moved workaround registry code to the Forge fix.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-11T13:03:54.299791Z",
+                "downloads": 10048,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "OVZspdxf",
+                        "hashes": {
+                            "sha512": "dcc9532e6188c8e9c523bee282779502ac90d400e8b95881522c294a596301781d0ccd8bddc625b8a787bb86b09f7208f0e90f380ea38f2ce2a4d89d3f91339c",
+                            "sha1": "05fd6b606802f3fce2b8eeead6913e84e5773c1a"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/FZqxBTST/collective-26.4.0-8.93.jar",
+                        "filename": "collective-26.4.0-8.93.jar",
+                        "primary": true,
+                        "size": 1731683,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "forge",
+                    "neoforge",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "SDT7IHPt",
+                "project_id": "e0M1UDsY",
+                "author_id": "NIbuUGD2",
+                "featured": false,
+                "name": "[Fabric/Forge/Neo] 26.4.0-8.92",
+                "version_number": "26.4.0-8.92-fabric+forge+neo",
+                "changelog": "<h2><img src=\"https://cdn.serilum.com/description/nameplate/whats-new.svg\" alt=\"What's new\"></h2><ul><li>Updated Collective to Minecraft version 26.4.</li></ul><br><h2><img src=\"https://cdn.serilum.com/description/nameplate/historic-changelog.svg\" alt=\"Historic changelog\"></h2><p>The complete changelog with detailed information about previous versions can be found on my website:<br>&nbsp;&gt; <a href=\"https://serilum.com/mods?changelog=collective\" target=\"_blank\" rel=\"nofollow noopener\">https://serilum.com/mods?changelog=collective</a></p>",
+                "changelog_url": null,
+                "date_published": "2026-12-10T10:07:13.412758Z",
+                "downloads": 13920,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "5vXVpIQw",
+                        "hashes": {
+                            "sha512": "c2aad98fc3d95978fbbe793612274fbc98670c890f8ec1343f509e5be3f58ca882b76d1156ded76b4085b8b4e95100ff391ef424d0a6d321f0669829f6b500e7",
+                            "sha1": "91d111930d9cdea58a1479d32de90989a57a5f3a"
+                        },
+                        "url": "https://cdn.modrinth.com/data/e0M1UDsY/versions/SDT7IHPt/collective-26.4.0-8.92.jar",
+                        "filename": "collective-26.4.0-8.92.jar",
+                        "primary": true,
+                        "size": 1732038,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "zsWJAbWj",
+                "project_id": "BzV6ulv0",
+                "author_id": "TFcvNRHd",
+                "featured": false,
+                "name": "Server-Side Waystones 1.3.3",
+                "version_number": "1.3.3+mc26.4",
+                "changelog": "- Update to 26.4\n  - Switch to Fabric's new permission API\n- Fix server freeze when fetching player head profiles\n- Add Minecraft version to version numbers",
+                "changelog_url": null,
+                "date_published": "2026-12-12T23:57:06.273617Z",
+                "downloads": 103,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "avjSU3Om",
+                        "hashes": {
+                            "sha512": "d4b6a0402aec6c8bdf0229ac481fee9eda5327b47c2242e22b3c74ace5cb655d423f3803d675bae5275f530646dd3fac6862e2e51a6fbb5b507665a792554b20",
+                            "sha1": "65458b851c22b9763ddc9888223e5e8af270a0fe"
+                        },
+                        "url": "https://cdn.modrinth.com/data/BzV6ulv0/versions/zsWJAbWj/sswaystones-1.3.3%2Bmc26.4.jar",
+                        "filename": "sswaystones-1.3.3+mc26.4.jar",
+                        "primary": true,
+                        "size": 1388918,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "xGdtZczs",
+                        "file_name": null,
+                        "dependency_type": "embedded"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "bWrNNfkb",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "aoNPsgHK",
+                "project_id": "XaDC71GB",
+                "author_id": "MllXIwZc",
+                "featured": true,
+                "name": "v2.0.8 ~ Fabric 26.4",
+                "version_number": "2.0.8-fabric-26.4",
+                "changelog": "\nPort to Fabric 26.4.\n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T16:26:16.566124Z",
+                "downloads": 9121,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "Br7SX0M0",
+                        "hashes": {
+                            "sha512": "599b4b25c2704258a5b7bec1bfd7a30db9969586086d027fb85eda48fe7c09a959b50d2062b4f290ae7921f0456fe8fc56173915613fe9682de6369df31dc1d7",
+                            "sha1": "f55295154a3327dd445da4c4db6ed1447efbb67a"
+                        },
+                        "url": "https://cdn.modrinth.com/data/XaDC71GB/versions/aoNPsgHK/lithostitched-2.0.8-fabric-26.4.jar",
+                        "filename": "lithostitched-2.0.8-fabric-26.4.jar",
+                        "primary": true,
+                        "size": 1058603,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "quilt"
+                ],
+                "environment": "server_only",
+                "id": "oqoFJCjs",
+                "project_id": "r0v8vy1s",
+                "author_id": "f6Ry7Czx",
+                "featured": false,
+                "name": "[26.4 Fabric] Alternate Current 1.9.0",
+                "version_number": "mc26.4-1.9.0",
+                "changelog": "# 1.9.0\n\nupdated to Minecraft 26.4",
+                "changelog_url": null,
+                "date_published": "2026-12-08T17:33:54.444063Z",
+                "downloads": 5827,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "5gk5gBto",
+                        "hashes": {
+                            "sha512": "a03bf7b7e301f791c2b21a08e2fb7e7d66068d82f9216bcb21a151db484a684ded883bcdfae8b742a92b42f63d8bc1c9a4bcfd29079b23be90cd331494d4ea94",
+                            "sha1": "ea924a98e093280fd3560e6e3c1987c4c97c0817"
+                        },
+                        "url": "https://cdn.modrinth.com/data/r0v8vy1s/versions/oqoFJCjs/alternate-current-mc26.4-1.9.0.jar",
+                        "filename": "alternate-current-mc26.4-1.9.0.jar",
+                        "primary": true,
+                        "size": 51796,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "quilt"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "TeGISspc",
+                "project_id": "gvQqBUqZ",
+                "author_id": "uhPSqlnd",
+                "featured": false,
+                "name": "Lithium 0.27.0 for Fabric",
+                "version_number": "mc26.4-0.27.0-fabric",
+                "changelog": "Lithium 0.27.0 is the first release for Minecraft 26.4.x.\n\nMake sure to take a backup of your world before using the mod and please report any bugs and mod compatibility issues at the [issue tracker](https://github.com/CaffeineMC/lithium-fabric/issues). You can check the [description of each optimization](https://github.com/CaffeineMC/lithium/blob/mc26.4-0.27.0/lithium-mixin-config.md) and how to disable it when encountering a problem.\n\n\n## Changes\n- Update to Minecraft 26.4",
+                "changelog_url": null,
+                "date_published": "2026-12-08T16:30:23.991630Z",
+                "downloads": 491825,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "riVYQnPk",
+                        "hashes": {
+                            "sha1": "c7ce10c4aa6da70cfc857972bb7bfa8b6a1c9d11",
+                            "sha512": "1d0913abd81d71841010208f813e9c641a3072ee85a28f2fedc10138ac83d4a395270b624f7157431d31f73bfe2207c367ac82aa436963a62c0e69ed40ede0d6"
+                        },
+                        "url": "https://cdn.modrinth.com/data/gvQqBUqZ/versions/TeGISspc/lithium-fabric-0.27.0%2Bmc26.4.jar",
+                        "filename": "lithium-fabric-0.27.0+mc26.4.jar",
+                        "primary": true,
+                        "size": 922379,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_and_server",
+                "id": "MJTdjpbz",
+                "project_id": "AVq17PqV",
+                "author_id": "rHdGpxOA",
+                "featured": false,
+                "name": "v26.4.0-mc26.4.x+fabric",
+                "version_number": "26.4.0",
+                "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [v26.4.0-mc26.4.x] - 2026-12-15\n\n### Changed\n\n- Update to Minecraft 26.4.x\n",
+                "changelog_url": null,
+                "date_published": "2026-12-15T09:47:30.372725Z",
+                "downloads": 856,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "B1nTsaMw",
+                        "hashes": {
+                            "sha512": "63805508579c5f1900cb71d6a0b42251118cfcf0b3b17ce40aceae6687d8aeec5f195d5f4e08b375c5a3002e10e7e4e509ac9924567c26b08f2af63a283fef1d",
+                            "sha1": "22a4c49a2d32aa432031925570676154c562a1c2"
+                        },
+                        "url": "https://cdn.modrinth.com/data/AVq17PqV/versions/MJTdjpbz/leavesbegone-v26.4.0-mc26.4.x%2Bfabric.jar",
+                        "filename": "leavesbegone-v26.4.0-mc26.4.x+fabric.jar",
+                        "primary": true,
+                        "size": 44459,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "ohNO6lps",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "QAGBst4M",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric",
+                    "neoforge"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "6z84fgxm",
+                "project_id": "uCdwusMi",
+                "author_id": "ksmgF6Gt",
+                "featured": false,
+                "name": "3.4.1 - 26.4 neo/fabric",
+                "version_number": "3.4.1-26.4",
+                "changelog": "\n\n## Highlights:\n\n- Add MC 26.4 support\n- Improve LOD loading speed\n- Improve LOD loading speed when zooming in\n\n\n## Full Changelog\n\n**Additions:**\n\n- MC 26.4 support\n\n<br/>\n\n**Improvements:**\n\n- Improve chunk -> LOD building performance for BigGlobe worlds\n- Optimize render loading\n- Reworked zoom and LOD render load priority\n\t- LODs will now start loading directly where the camera is looking\n\n<br/>\n\n**Changes:**\n\n- Updated ZStd library 1.5 -> 1.6\n\n<br/>\n\n**Bug Fixes:**\n\n- Fix corrupted LOD data not being deleted\n\n<br/>\n\n**Removals:**\n\n- Remove raw OpenGL rendering for MC 26.4\n\t- All older MC versions still have raw OpenGL rendering\n\t- This is in preparation for MC moving fully to Vulkan\n\n  ",
+                "changelog_url": null,
+                "date_published": "2026-12-09T02:21:33.719942Z",
+                "downloads": 57742,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "JHF7Zubv",
+                        "hashes": {
+                            "sha512": "8202105f68e9f89232dbd8c25e091799974b90207f32f122444800f4267473060630c565c88170fc5eafc6a232c3a70e997d75356151884ce5c417f02a2d0578",
+                            "sha1": "4e1e909082625634e6600139dae522cef342d940"
+                        },
+                        "url": "https://cdn.modrinth.com/data/uCdwusMi/versions/6z84fgxm/DistantHorizons-3.4.1-26.4-fabric-neoforge.jar",
+                        "filename": "DistantHorizons-3.4.1-26.4-fabric-neoforge.jar",
+                        "primary": true,
+                        "size": 29730037,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "server_only",
+                "id": "3p5qI8tY",
+                "project_id": "bWrNNfkb",
+                "author_id": "Yb5ERais",
+                "featured": false,
+                "name": "Floodgate-Fabric-2.2.8-b70",
+                "version_number": "2.2.8-b70",
+                "changelog": "A changelog can be found at https://github.com/GeyserMC/Floodgate-Modded/commits",
+                "changelog_url": null,
+                "date_published": "2026-12-16T15:09:43.231989Z",
+                "downloads": 130,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "MzFhEJQ4",
+                        "hashes": {
+                            "sha512": "9c39bfb79bbdd2921a28d078a4905218ea05f021b6dc3c0e53017762351080c54dd63821b88c891a44d2254f1297a2d741b06bb4f3680e846799e2258dd0dde9",
+                            "sha1": "47802858ca1f83afda8a2935806cb21e65022cbc"
+                        },
+                        "url": "https://cdn.modrinth.com/data/bWrNNfkb/versions/3p5qI8tY/Floodgate-Fabric-2.2.8-b70.jar",
+                        "filename": "Floodgate-Fabric-2.2.8-b70.jar",
+                        "primary": true,
+                        "size": 2518319,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_and_server",
+                "id": "SzVdWkgY",
+                "project_id": "ohNO6lps",
+                "author_id": "rHdGpxOA",
+                "featured": false,
+                "name": "v26.4.2-mc26.4.x+fabric",
+                "version_number": "26.4.2",
+                "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [v26.4.2-mc26.4.x] - 2026-12-12\n\n### Added\n\n- Add back the Minecraft Forge platform, now that Minecraft Forge is available for Minecraft 26.4.x\n\n## [v26.4.1-mc26.4.x] - 2026-12-08\n\n### Fixed\n\n- Fix outdated configuration screen language keys\n\n## [v26.4.0-mc26.4.x] - 2026-12-08\n\n### Added\n\n- Add `ConfigScreenFactoryRegistry::register` for registering NeoForge's default `ConfigurationScreen` without a custom\n  factory\n\n### Changed\n\n- Update to Minecraft 26.4.x\n- Bump the API to v6, moving `fuzs.forgeconfigapiport.fabric.api.v5` to `fuzs.forgeconfigapiport.fabric.api.v6`\n- Move `fuzs.forgeconfigapiport.neoforge.api.v5.ForgeConfigRegistry` to\n  `fuzs.forgeconfigapiport.neoforge.api.v6.ForgeConfigRegistry`\n- Move the NeoForge classes bundled on Fabric from `net.neoforged.fml` and `net.neoforged.neoforge` to\n  `fuzs.forgeconfigapiport.fabric.fml` and `fuzs.forgeconfigapiport.fabric.neoforge`, while `IConfigSpec`,\n  `ModConfigSpec` and `TranslatableEnum` stay in `net.neoforged`\n- Pass a `ModContainer` instead of the mod id to factories registered via `ConfigScreenFactoryRegistry::register`\n- Rename `ModConfig.Type.COMMON` to `LOCAL` and `ModConfig.Type.SERVER` to `SYNCED`, including the default `-local`\n  and `-synced` config file suffixes\n- Load synced configs from the global config directory with a world's `syncedconfig` directory as override, replacing\n  the `serverconfig` directory\n- Rename the `defaultConfigsPath` option in `forgeconfigapiport.toml` to `defaultConfigPath`\n\n### Removed\n\n- Remove the Minecraft Forge platform, which is not available for Minecraft 26.4.x yet\n- Remove the `/config showfile` client command\n- Remove the deprecated `ConfigurationScreen` constructors taking a mod id on Fabric\n",
+                "changelog_url": null,
+                "date_published": "2026-12-12T12:39:28.378102Z",
+                "downloads": 48218,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "eCXlnln4",
+                        "hashes": {
+                            "sha1": "ae16add36bbb6397e74890a9eb88beb190310147",
+                            "sha512": "547c98ad5a7bce92086c3bc2dff0cea331227fa856edfdc70a44e7ae49de95042c923d59a79d13ab9aa17de022b7d6dee9722b0cae5302ebb33aadfffd59c6a8"
+                        },
+                        "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/SzVdWkgY/forgeconfigapiport-v26.4.2-mc26.4.x%2Bfabric.jar",
+                        "filename": "forgeconfigapiport-v26.4.2-mc26.4.x+fabric.jar",
+                        "primary": true,
+                        "size": 608141,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "mOgUt4GM",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    }
+                ]
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_and_server",
+                "id": "LzFEvKH9",
+                "project_id": "ohNO6lps",
+                "author_id": "rHdGpxOA",
+                "featured": false,
+                "name": "v26.4.1-mc26.4.x+fabric",
+                "version_number": "26.4.1",
+                "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [v26.4.1-mc26.4.x] - 2026-12-08\n\n### Fixed\n\n- Fix outdated configuration screen language keys\n\n## [v26.4.0-mc26.4.x] - 2026-12-08\n\n### Added\n\n- Add `ConfigScreenFactoryRegistry::register` for registering NeoForge's default `ConfigurationScreen` without a custom\n  factory\n\n### Changed\n\n- Update to Minecraft 26.4.x\n- Bump the API to v6, moving `fuzs.forgeconfigapiport.fabric.api.v5` to `fuzs.forgeconfigapiport.fabric.api.v6`\n- Move `fuzs.forgeconfigapiport.neoforge.api.v5.ForgeConfigRegistry` to\n  `fuzs.forgeconfigapiport.neoforge.api.v6.ForgeConfigRegistry`\n- Move the NeoForge classes bundled on Fabric from `net.neoforged.fml` and `net.neoforged.neoforge` to\n  `fuzs.forgeconfigapiport.fabric.fml` and `fuzs.forgeconfigapiport.fabric.neoforge`, while `IConfigSpec`,\n  `ModConfigSpec` and `TranslatableEnum` stay in `net.neoforged`\n- Pass a `ModContainer` instead of the mod id to factories registered via `ConfigScreenFactoryRegistry::register`\n- Rename `ModConfig.Type.COMMON` to `LOCAL` and `ModConfig.Type.SERVER` to `SYNCED`, including the default `-local`\n  and `-synced` config file suffixes\n- Load synced configs from the global config directory with a world's `syncedconfig` directory as override, replacing\n  the `serverconfig` directory\n- Rename the `defaultConfigsPath` option in `forgeconfigapiport.toml` to `defaultConfigPath`\n\n### Removed\n\n- Remove the Minecraft Forge platform, which is not available for Minecraft 26.4.x yet\n- Remove the `/config showfile` client command\n- Remove the deprecated `ConfigurationScreen` constructors taking a mod id on Fabric\n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T22:47:16.147684Z",
+                "downloads": 105448,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "ZTWAnNa7",
+                        "hashes": {
+                            "sha512": "5d155bfeef95c0587a7f9170cf5aaad8310ae2acb1259cb11596c1715675439ed7987e688679c70aba64a69344c48923a9cbf0b0beb3bf19a36acfb20dc4b5d0",
+                            "sha1": "56d6d66656ed6a8bb3fa8fcabb386e9138370195"
+                        },
+                        "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/LzFEvKH9/forgeconfigapiport-v26.4.1-mc26.4.x%2Bfabric.jar",
+                        "filename": "forgeconfigapiport-v26.4.1-mc26.4.x+fabric.jar",
+                        "primary": true,
+                        "size": 607951,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "mOgUt4GM",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            },
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_and_server",
+                "id": "u0yPk0wC",
+                "project_id": "ohNO6lps",
+                "author_id": "rHdGpxOA",
+                "featured": false,
+                "name": "v26.4.0-mc26.4.x+fabric",
+                "version_number": "26.4.0",
+                "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [v26.4.0-mc26.4.x] - 2026-12-08\n\n### Added\n\n- Add `ConfigScreenFactoryRegistry::register` for registering NeoForge's default `ConfigurationScreen` without a custom\n  factory\n\n### Changed\n\n- Update to Minecraft 26.4.x\n- Bump the API to v6, moving `fuzs.forgeconfigapiport.fabric.api.v5` to `fuzs.forgeconfigapiport.fabric.api.v6`\n- Move `fuzs.forgeconfigapiport.neoforge.api.v5.ForgeConfigRegistry` to\n  `fuzs.forgeconfigapiport.neoforge.api.v6.ForgeConfigRegistry`\n- Move the NeoForge classes bundled on Fabric from `net.neoforged.fml` and `net.neoforged.neoforge` to\n  `fuzs.forgeconfigapiport.fabric.fml` and `fuzs.forgeconfigapiport.fabric.neoforge`, while `IConfigSpec`,\n  `ModConfigSpec` and `TranslatableEnum` stay in `net.neoforged`\n- Pass a `ModContainer` instead of the mod id to factories registered via `ConfigScreenFactoryRegistry::register`\n- Rename `ModConfig.Type.COMMON` to `LOCAL` and `ModConfig.Type.SERVER` to `SYNCED`, including the default `-local`\n  and `-synced` config file suffixes\n- Load synced configs from the global config directory with a world's `syncedconfig` directory as override, replacing\n  the `serverconfig` directory\n- Rename the `defaultConfigsPath` option in `forgeconfigapiport.toml` to `defaultConfigPath`\n\n### Removed\n\n- Remove the Minecraft Forge platform, which is not available for Minecraft 26.4.x yet\n- Remove the `/config showfile` client command\n- Remove the deprecated `ConfigurationScreen` constructors taking a mod id on Fabric\n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T21:47:03.578882Z",
+                "downloads": 550,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "WM7VQYKK",
+                        "hashes": {
+                            "sha1": "04d1c5c650b0aa54b1e77ca827e6a8395fbaad49",
+                            "sha512": "ccad1884770fcc860b305caf0bb63bcbadcba67ce0ff4192d1ff8622952a7de9e3c01137103aac460e6951f76a71d16f4f5b3e48c5efb7b416efe08fcccd3bf8"
+                        },
+                        "url": "https://cdn.modrinth.com/data/ohNO6lps/versions/u0yPk0wC/forgeconfigapiport-v26.4.0-mc26.4.x%2Bfabric.jar",
+                        "filename": "forgeconfigapiport-v26.4.0-mc26.4.x+fabric.jar",
+                        "primary": true,
+                        "size": 607906,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "mOgUt4GM",
+                        "file_name": null,
+                        "dependency_type": "optional"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "819FoL1q",
+                "project_id": "Ps1zyz6x",
+                "author_id": "KdStZyTU",
+                "featured": false,
+                "name": "0.3.0-alpha.0.10 devbuild for fabric 26.4",
+                "version_number": "0.3.0-alpha.0.10+26.4",
+                "changelog": "This version is uploaded automatically by GitHub Actions.  \n\nChangelog:  \n- [16c48627](https://github.com/RelativityMC/ScalableLux/commit/16c48627d2a70848f7a828373e93c91bc57a4a08) build: 26.4 - ishland  \n",
+                "changelog_url": null,
+                "date_published": "2026-12-08T19:00:37.244599Z",
+                "downloads": 90855,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "woNnunlR",
+                        "hashes": {
+                            "sha512": "7fab90bbb9a0e9b7a68ecf239e727b36b9f205287be85f788462ebd173d1e7c76cc4c09a0989609b03a40fe42ddad3b766b52af2f4ac08f4565ef075e1e6cc02",
+                            "sha1": "ff4cd6d827d0631ce6452b53088311fef01995be"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/819FoL1q/ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar",
+                        "filename": "ScalableLux-fabric-mc26.4-0.3.0-alpha.0.10-all.jar",
+                        "primary": true,
+                        "size": 192495,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            },
+            {
+                "game_versions": [
+                    "26.4-rc-1",
+                    "26.4-rc-2",
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_or_server_prefers_both",
+                "id": "6mvBLkEo",
+                "project_id": "Ps1zyz6x",
+                "author_id": "KdStZyTU",
+                "featured": false,
+                "name": "0.3.0-alpha.0.9 devbuild for fabric 26.4-rc-1",
+                "version_number": "0.3.0-alpha.0.9+26.4-rc-1",
+                "changelog": "This version is uploaded automatically by GitHub Actions.  \n\nChangelog:  \n- [038c15b3](https://github.com/RelativityMC/ScalableLux/commit/038c15b34efd3f93e186bf64f3b1ac563060e2a0) build: 26.4-rc-1 - ishland  \n",
+                "changelog_url": null,
+                "date_published": "2026-12-07T15:27:07.856271Z",
+                "downloads": 1678,
+                "version_type": "alpha",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "DHLEG9SL",
+                        "hashes": {
+                            "sha1": "2680887bfa2c934bf806f8bd670796c35940b942",
+                            "sha512": "73c20425615d4fa4bd8a0c6f79ef665bdc83bb0f3a4bbb6c93cd5a47389b6c1fefde77cd99c5a401ba71ed9984793768047fd206329f993006cfa4d9e6eb87fb"
+                        },
+                        "url": "https://cdn.modrinth.com/data/Ps1zyz6x/versions/6mvBLkEo/ScalableLux-fabric-mc26.4-rc-1-0.3.0-alpha.0.9-all.jar",
+                        "filename": "ScalableLux-fabric-mc26.4-rc-1-0.3.0-alpha.0.9-all.jar",
+                        "primary": true,
+                        "size": 192499,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": []
+            }
+        ],
+        [
+            {
+                "game_versions": [
+                    "26.4"
+                ],
+                "loaders": [
+                    "fabric"
+                ],
+                "environment": "client_and_server",
+                "id": "EcSbrLRh",
+                "project_id": "QAGBst4M",
+                "author_id": "rHdGpxOA",
+                "featured": false,
+                "name": "v26.4.2-mc26.4.x+fabric",
+                "version_number": "26.4.2",
+                "changelog": "# Changelog\n\nAll notable changes to this project will be documented in this file.\n\nThe format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),\nand this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).\n\n## [v26.4.2-mc26.4.x] - 2026-12-14\n\n### Added\n\n- Add `BuiltInContentContext` and `BuiltInClientContentContext` for registering content to built-in registries\n- Widen some new `AbstractContainerScreen` methods\n\n## [v26.4.1-mc26.4.x] - 2026-12-13\n\n### Changed\n\n- Update for NeoForge 26.4.0.24-beta\n- Move `common.api.init.v3` to `v4`\n\n### Removed\n\n- Remove `TransformingForwardingList`\n\n## [v26.4.0-mc26.4.x] - 2026-12-12\n\n### Added\n\n- Add `ClientRegistryManager` for registering to client registries\n- Add `BuiltInClientRegistryFactory` and `ClientGameRegistriesContext` for creating new client registries\n- Split `ParticleGroupsContext` from the old `ParticleProvidersContext` for registering particle groups\n\n### Changed\n\n- Update to Minecraft 26.4.x\n- Rename `GuiLayersContext` to `HudLayersContext` and adapt it to the new HUD layer API\n- Rework `RegistryFactory` into `BuiltInRegistryFactory` for creating built-in registries\n- Rework `RegistryManager` around `BuiltInRegistrar`, renaming `makeKey` to `id` and `makeResourceKey` to `key`\n- Rework `RegistryManager::registerArgumentType` around the new `SerializableArgument` API\n- Rework `TooltipBuilder` around vanilla widget tooltip properties, adding item tooltip support\n- Rework `RenderPipelinesContext` for the new render pipeline API\n- Rework `DataProviderBuilder` for NeoForge's new registry gathering events, adding\n  `DataProviderBuilder::addGeneratedNamespace`\n- Update `ScreenEvents` callbacks by removing mouse position and partial tick arguments\n- Migrate biome selectors and transformers to `RegistryAccess`\n- Update `GameplayContentContext` to use the new `FLAMMABLE` data map on NeoForge\n- Generate config screen translations via a separate language provider instead of hardcoding them\n- Allow `LookupHelper` to resolve client registries\n\n### Removed\n\n- Remove `RenderGuiEvents` in favor of `HudLayersContext`\n- Remove `EntityRenderersContext`, `BlockEntityRenderersContext`, `MenuScreensContext` and `ParticleProvidersContext`\n  in favor of `ClientRegistryManager`\n- Remove `ItemModelsContext`\n- Remove `TagFactory` while moving its helpers to `ContentRegistrationHelper`\n- Remove `DataPackReloadListenersContext`\n- Remove `ShapesHelper`, `NbtSerializable`, `MutableSoundType`, `HolderBackedSoundType` and `ListBackedContainer`\n- Remove `FabricEventFactory` in favor of Fabric API's `EventFactory`\n- Remove remaining deprecated methods from `DataProviderBuilder`, `DataProviderContext`, `BlockSetFamily` and\n  `ContainerMenuHelper`\n",
+                "changelog_url": null,
+                "date_published": "2026-12-14T23:05:14.447657Z",
+                "downloads": 7979,
+                "version_type": "release",
+                "status": "listed",
+                "requested_status": null,
+                "files": [
+                    {
+                        "id": "SJq6Tr8G",
+                        "hashes": {
+                            "sha1": "168b72b4f93a22240645f7a4a9f30cb4fb9564d9",
+                            "sha512": "cfdd375939ef7eb87bfbc75d7979cead58a4947f298cf0c9af0bc639a81642b2ac0c589052167ccc006779e9d4c0efe8ccf300aae574e36eded5fb59c94cc50c"
+                        },
+                        "url": "https://cdn.modrinth.com/data/QAGBst4M/versions/EcSbrLRh/puzzleslib-v26.4.2-mc26.4.x%2Bfabric.jar",
+                        "filename": "puzzleslib-v26.4.2-mc26.4.x+fabric.jar",
+                        "primary": true,
+                        "size": 1078014,
+                        "file_type": null
+                    }
+                ],
+                "dependencies": [
+                    {
+                        "version_id": null,
+                        "project_id": "P7dR8mSH",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    },
+                    {
+                        "version_id": null,
+                        "project_id": "ohNO6lps",
+                        "file_name": null,
+                        "dependency_type": "required"
+                    }
+                ]
+            }
+        ]
+    ]
+}

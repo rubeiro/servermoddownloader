@@ -1,0 +1,148 @@
+{
+    "mods": [
+        {
+            "title": "Async",
+            "slug": "async",
+            "id": "vEC2jm6I",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Immersive Optimization",
+            "slug": "immersive-optimization",
+            "id": "vNZgQmjg",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "ZConfig",
+            "slug": "zconfig",
+            "id": "4qmvXRB9",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Areed's CoreLib",
+            "slug": "areed-corelib",
+            "id": "AMbmkZAM",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "BlueMap Entities",
+            "slug": "bluemap-entities",
+            "id": "99IreA6y",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "BlueMap Offline Player Markers (Fabric)",
+            "slug": "bluemap-offline-player-markers-fabric",
+            "id": "4h9u0qdE",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Streams Reflowing",
+            "slug": "streams-reflowing",
+            "id": "oLS8HdJ1",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Continents",
+            "slug": "continents",
+            "id": "bQ5TJA1E",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "wiget's worldgen config (wwc)",
+            "slug": "wigets-worldgen-config",
+            "id": "UX9t75VX",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "BlueMap Custom Skin Server",
+            "slug": "bcss",
+            "id": "yMAHcHNr",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "AppleSkin",
+            "slug": "appleskin",
+            "id": "EsAfCjCV",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Fabric Custom Names",
+            "slug": "fabric-custom-names",
+            "id": "saIlazMs",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "GeyserFixes",
+            "slug": "geyserfixes",
+            "id": "lFuGHOE0",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Fast Noise",
+            "slug": "zfastnoise",
+            "id": "OnlVIpq5",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Geyser",
+            "slug": "geyser",
+            "id": "wKkoqHrH",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Geophilic",
+            "slug": "geophilic",
+            "id": "hl5OLM95",
+            "detail": {
+                "version": null,
+                "loader": "fabric"
+            }
+        }
+    ]
+}

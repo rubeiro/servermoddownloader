@@ -1,0 +1,247 @@
+{
+    "mods": [
+        {
+            "title": "Krypton",
+            "slug": "krypton",
+            "id": "fQEb0iXm",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Alternate Current",
+            "slug": "alternate-current",
+            "id": "r0v8vy1s",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "ScalableLux",
+            "slug": "scalablelux",
+            "id": "Ps1zyz6x",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Fabric Language Kotlin",
+            "slug": "fabric-language-kotlin",
+            "id": "Ha28R6CL",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "LazyAI",
+            "slug": "lazyai",
+            "id": "qgWgCnzi",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Floodgate",
+            "slug": "floodgate",
+            "id": "bWrNNfkb",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Double Doors",
+            "slug": "double-doors",
+            "id": "JrvR9OHr",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Unloaded Activity",
+            "slug": "unloaded-activity",
+            "id": "Oo4rJCDP",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "BlueMap Sign Markers",
+            "slug": "bluemap-sign-markers",
+            "id": "i5ZtmNIW",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Distant Horizons",
+            "slug": "distanthorizons",
+            "id": "uCdwusMi",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "spark",
+            "slug": "spark",
+            "id": "l6YH9Als",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Server-Side Waystones",
+            "slug": "sswaystones",
+            "id": "BzV6ulv0",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "BlueMap",
+            "slug": "bluemap",
+            "id": "swbUV1cr",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Collective",
+            "slug": "collective",
+            "id": "e0M1UDsY",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Lithostitched",
+            "slug": "lithostitched",
+            "id": "XaDC71GB",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "ServerCore",
+            "slug": "servercore",
+            "id": "4WWQxlQP",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Cloth Config API",
+            "slug": "cloth-config",
+            "id": "9s6osm5g",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Leaves Be Gone",
+            "slug": "leaves-be-gone",
+            "id": "AVq17PqV",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Fabric API",
+            "slug": "fabric-api",
+            "id": "P7dR8mSH",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Lithium",
+            "slug": "lithium",
+            "id": "gvQqBUqZ",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Death Backup",
+            "slug": "death-backup",
+            "id": "Ot5JFxuv",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Concurrent Chunk Management Engine (Fabric)",
+            "slug": "c2me-fabric",
+            "id": "VSNURh3q",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Forge Config API Port",
+            "slug": "forge-config-api-port",
+            "id": "ohNO6lps",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Skin Restorer",
+            "slug": "skinrestorer",
+            "id": "ghrZDhGW",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "FerriteCore",
+            "slug": "ferrite-core",
+            "id": "uXXizFIs",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Cristel Lib",
+            "slug": "cristel-lib",
+            "id": "cl223EMc",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        },
+        {
+            "title": "Puzzles Lib",
+            "slug": "puzzles-lib",
+            "id": "QAGBst4M",
+            "detail": {
+                "version": "26.4",
+                "loader": "fabric"
+            }
+        }
+    ]
+}
