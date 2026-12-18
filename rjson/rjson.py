@@ -12,7 +12,7 @@ logger = logging.getLogger(__name__)
 
 def clear_file():
     with open(log_file, "w") as file:
-        file.write(b"") # clears log file
+        file.write("") # clears log file
 
 class store:
     """Simplified JSON datastore module"""

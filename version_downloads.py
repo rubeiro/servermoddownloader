@@ -50,6 +50,7 @@ class ModManager:
             else:
                 yes = False; self.incompatible.append(entry)
         clear(); compat_store.save({"mods":self.compatible}); incompat_store.save({"mods":self.incompatible})
+        self.display_mods()
     
     def display_mods(self):
         clear(); print(f"[All Mod Compatibility]  [Ver: {self.version}]  [Loader: {self.loader}]")
@@ -60,9 +61,9 @@ class ModManager:
             max_title = 0
         
         for i, project in enumerate(self.compatible):
-            print(f"\t[{i+1}] - {project['title']}")
+            print(f"\t[{i+1}] - {project['title']}"); sleep(0.05)
         for i, project in enumerate(self.incompatible):
-            print(f"\t[{i+len(self.compatible)+1}] - "f"{project['title']:<{max_title}} - INCOMPATIBLE")
+            print(f"\t[{i+len(self.compatible)+1}] - "f"{project['title']:<{max_title}} - INCOMPATIBLE"); sleep(0.05)
         print(f"\tTotal: "f"{"":<{max_title}}   {f"{len(self.compatible)}/{len(self.compatible)+len(self.incompatible)}"}")
         input("\n\n[Enter to continue]")
         
