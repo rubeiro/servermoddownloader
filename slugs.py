@@ -41,6 +41,7 @@ slugs=[
     "bluemap",
     "async",
     "appleskin",
-    "alternate-current"
+    "alternate-current",
+    "no-chat-reports",
 ]
 
