@@ -58,5 +58,7 @@ mods = {
     "replanting-crops": {"site": "modrinth"},
     "vmp-fabric": {"site": "modrinth"},
     "playtimecommand": {"site": "modrinth"},
-    "maps3d":{"site":"curseforge","id":"1682523"}
+    "maps3d":{"site":"curseforge","id":"1682523"},
+    "seasonfall":{"site":"curseforge","id":"1725686"},
+    "stormcell":{"site":"curseforge","id":"1725678"},
 }

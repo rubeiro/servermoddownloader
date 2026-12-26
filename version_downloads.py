@@ -34,6 +34,8 @@ class ModManager:
         self.compatible = []
         self.incompatible = []
         
+        clear(); print("Working...")
+        
         # MODRINTH FILES
         
         slugs_list_modrinth = [key for key, val in mods.items() if val["site"] == "modrinth"]
@@ -46,15 +48,17 @@ class ModManager:
         
         projects_modrinth = response.json()
         
+        print("Updating Modrinth mods...")
+        
         for i, project in enumerate(projects_modrinth):
-            clear(); print(f"{i}/{len(slugs_list_modrinth)}"); sleep(0.01)
+            sleep(0.01)
+            #print(f"{i}/{len(slugs_list_modrinth)}")
             entry = {"title":project["title"], "slug":project["slug"], "id":project["id"], "provider":"modrinth", "detail":{"version":self.version if self.version in project["game_versions"] else None, "loader":self.loader if self.loader in project["loaders"] else None}}
             
             if self.loader in project["loaders"] and self.version in project["game_versions"]:
                 yes = True; self.compatible.append(entry)
             else:
                 yes = False; self.incompatible.append(entry)
-        clear()
         
         # CURSEFORGE FILES
         
@@ -62,8 +66,10 @@ class ModManager:
         
         cf_errors = False
         
+        print("Updating Curseforge mods...")
+        
         for i, project in enumerate(slugs_list_curseforge):
-            clear(); print(f"{i}/{len(slugs_list_curseforge)}  {"WARNING" if cf_errors else ""}"); sleep(0.01)
+            sleep(0.01)
             cf_response = requests.get(get_curseforge_version_url(project["id"], curseforge_versions[self.version])).json()
             if len(cf_response["data"]) == 0: cf_errors = True; self.incompatible.append({"slug":project["slug"], "provider":"curseforge", "title":project["slug"].capitalize()}); continue
             else: 
@@ -73,7 +79,9 @@ class ModManager:
         
         #
         
-        clear(); compat_store.save({"mods":self.compatible}); incompat_store.save({"mods":self.incompatible})
+        print("Success"); sleep(0.5)
+        
+        compat_store.save({"mods":self.compatible}); incompat_store.save({"mods":self.incompatible})
         self.display_mods()
     
     def display_mods(self):
