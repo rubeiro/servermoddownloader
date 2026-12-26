@@ -1,4 +1,5 @@
-from slugs import slugs
+from other_funcs import *
+from slugs import mods, curseforge_versions
 from time import sleep
 from os import system
 from rjson import rjson
@@ -33,22 +34,45 @@ class ModManager:
         self.compatible = []
         self.incompatible = []
         
+        # MODRINTH FILES
+        
+        slugs_list_modrinth = [key for key, val in mods.items() if val["site"] == "modrinth"]
+        
         response = requests.get(
             f"{base_url}/projects",
-            params={"ids": json.dumps(slugs)}
+            params={"ids": json.dumps(slugs_list_modrinth)}
         )
         response.raise_for_status()
         
-        projects = response.json()
+        projects_modrinth = response.json()
         
-        for i, project in enumerate(projects):
-            clear(); print(f"{i}/{len(slugs)}"); sleep(0.05)
-            entry = {"title":project["title"], "slug":project["slug"], "id":project["id"], "detail":{"version":self.version if self.version in project["game_versions"] else None, "loader":self.loader if self.loader in project["loaders"] else None}}
+        for i, project in enumerate(projects_modrinth):
+            clear(); print(f"{i}/{len(slugs_list_modrinth)}"); sleep(0.01)
+            entry = {"title":project["title"], "slug":project["slug"], "id":project["id"], "provider":"modrinth", "detail":{"version":self.version if self.version in project["game_versions"] else None, "loader":self.loader if self.loader in project["loaders"] else None}}
             
             if self.loader in project["loaders"] and self.version in project["game_versions"]:
                 yes = True; self.compatible.append(entry)
             else:
                 yes = False; self.incompatible.append(entry)
+        clear()
+        
+        # CURSEFORGE FILES
+        
+        slugs_list_curseforge = [{"slug":key, "id":val["id"]} for key, val in mods.items() if val["site"] == "curseforge"]
+        
+        cf_errors = False
+        
+        for i, project in enumerate(slugs_list_curseforge):
+            clear(); print(f"{i}/{len(slugs_list_curseforge)}  {"WARNING" if cf_errors else ""}"); sleep(0.01)
+            cf_response = requests.get(get_curseforge_version_url(project["id"], curseforge_versions[self.version])).json()
+            if len(cf_response["data"]) == 0: cf_errors = True; self.incompatible.append({"slug":project["slug"], "provider":"curseforge", "title":project["slug"].capitalize()}); continue
+            else: 
+                correct_version = cf_response["data"][0]
+                entry = {"slug":project["slug"], "title":project["slug"].capitalize(), "version_id":correct_version["id"], "filename":correct_version["fileName"], "provider":"curseforge"}
+                self.compatible.append(entry)
+        
+        #
+        
         clear(); compat_store.save({"mods":self.compatible}); incompat_store.save({"mods":self.incompatible})
         self.display_mods()
     
@@ -61,25 +85,29 @@ class ModManager:
             max_title = 0
         
         for i, project in enumerate(self.compatible):
-            print(f"\t[{i+1}] - {project['title']}"); sleep(0.05)
+            print(f"\t[{i+1}] - {project['title']} {"(cf)" if project["provider"] == "curseforge" else ""}"); sleep(0.01)
         for i, project in enumerate(self.incompatible):
-            print(f"\t[{i+len(self.compatible)+1}] - "f"{project['title']:<{max_title}} - INCOMPATIBLE"); sleep(0.05)
-        print(f"\tTotal: "f"{"":<{max_title}}   {f"{len(self.compatible)}/{len(self.compatible)+len(self.incompatible)}"}")
+            print(f"\t[{i+len(self.compatible)+1}] - "f"{project['title']:<{max_title}} - INCOMPATIBLE {"(cf)" if project["provider"] == "curseforge" else ""}"); sleep(0.01)
+        print(f"\tTotal: "f"{"":<{max_title}}   {f"{len(self.compatible)}/{len(self.compatible)+len(self.incompatible)}"}   ({round((len(self.compatible)/(len(self.compatible)+len(self.incompatible)))*100, 1)}% updated)")
         input("\n\n[Enter to continue]")
         
     def download_mods(self):
         for project in self.compatible:
-            response = requests.get(
-                f"{base_url}/project/{project["id"]}/version",
-                params={
-                    "loaders": json.dumps([self.loader]),
-                    "game_versions": json.dumps([self.version])
-                }
-            )
-            response.raise_for_status()
-            version = response.json()
-            webbrowser.open(version[0]["files"][0]["url"])
-            print(f"Downloading {project["slug"]}")
+            if project["provider"] == "modrinth":
+                response = requests.get(
+                    f"{base_url}/project/{project["id"]}/version",
+                    params={
+                        "loaders": json.dumps([self.loader]),
+                        "game_versions": json.dumps([self.version])
+                    }
+                )
+                response.raise_for_status()
+                version = response.json()
+                webbrowser.open(version[0]["files"][0]["url"])
+                print(f"Downloading {project["slug"]}")
+            elif project["provider"] == "curseforge":
+                webbrowser.open(get_curseforge_download_url(project["version_id"], project["filename"]))
+                print(f"Downloading {project["slug"]}")
         print("Success!")
         input("[Enter to continue]")
     
