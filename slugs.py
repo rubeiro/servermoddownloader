@@ -2,7 +2,9 @@ curseforge_versions = {
     "26.3":"17045",
     "26.4":"17552",
     "26.4.1":"17636"
-}
+} 
+# because they are stupid arbritatry numbers instead of something simple
+# also because i dont want to make an account to set up the api
 
 mods = {
     "zfastnoise": {"site": "modrinth"},
