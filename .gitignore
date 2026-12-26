@@ -430,7 +430,9 @@ __pycache__/
 rjson/json/mods-compat.json
 rjson/json/mods-incompat.json
 rjson/log/rjson.log
+rjson/__pycache__/
 *.pyc
+test.py
 
 # Virtual environments
 .env/
