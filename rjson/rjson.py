@@ -3,6 +3,7 @@ import json, logging
 
 base = Path(__file__).parent
 jbase = base/"json"
+jbase.mkdir(parents=True, exist_ok=True)
 
 log_folder = base/"log"
 log_folder.mkdir(parents=True, exist_ok=True)

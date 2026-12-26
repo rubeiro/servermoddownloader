@@ -125,7 +125,7 @@ class ModManager:
         self.loader = input(f"Loader (curr. {self.loader}): ")
         misc_store.save({"loader":self.loader,"version":self.version})
     
-    def menu(self):
+    def menu(self):        
         while True:
             clear()
             print(f"[Main Menu]  [Ver: {self.version}]  [Loader: {self.loader}]")

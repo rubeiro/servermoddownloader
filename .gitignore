@@ -429,8 +429,10 @@ FodyWeavers.xsd
 __pycache__/
 rjson/json/mods-compat.json
 rjson/json/mods-incompat.json
+rjson/json/mods-settings.json
 rjson/log/rjson.log
 rjson/__pycache__/
+rjson/json
 *.pyc
 test.py
 
