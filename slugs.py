@@ -9,7 +9,6 @@ curseforge_versions = {
 mods = {
     "zfastnoise": {"site": "modrinth"},
     "zconfig": {"site": "modrinth"},
-    "wigets-worldgen-config": {"site": "modrinth"},
     "unloaded-activity": {"site": "modrinth"},
     "streams-reflowing": {"site": "modrinth"},
     "sswaystones": {"site": "modrinth"},
@@ -63,4 +62,5 @@ mods = {
     "maps3d":{"site":"curseforge","id":"1682523"},
     "seasonfall":{"site":"curseforge","id":"1725686"},
     "stormcell":{"site":"curseforge","id":"1725678"},
+    "autonomous-minecarts": {"site": "modrinth"},
 }

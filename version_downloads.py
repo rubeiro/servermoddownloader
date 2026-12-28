@@ -111,7 +111,7 @@ class ModManager:
                 )
                 response.raise_for_status()
                 version = response.json()
-                webbrowser.open(version[0]["files"][0]["url"])
+                webbrowser.open(version[0]["files"][0]["url"]) # download using webbrowser because im genuinely too lazy to use requests for it
                 print(f"Downloading {project["slug"]}")
             elif project["provider"] == "curseforge":
                 webbrowser.open(get_curseforge_download_url(project["version_id"], project["filename"]))
