@@ -1,11 +1,13 @@
 from other_funcs import *
-from slugs import mods, curseforge_versions
+from slugs import get_slugs, curseforge_versions
 from time import sleep
 from os import system
 from rjson import rjson
 import json
 import requests
 import webbrowser
+
+mods = get_slugs()
 
 compat_store = rjson.store("mods-compat")
 incompat_store = rjson.store("mods-incompat")

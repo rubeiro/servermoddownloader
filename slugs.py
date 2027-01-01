@@ -20,7 +20,6 @@ mods = {
     "lithostitched": {"site": "modrinth"},
     "lithium": {"site": "modrinth"},
     "leaves-be-gone": {"site": "modrinth"},
-    "lazyai": {"site": "modrinth"},
     "krypton": {"site": "modrinth"},
     "immersive-optimization": {"site": "modrinth"},
     "geyserfixes": {"site": "modrinth"},
@@ -63,4 +62,9 @@ mods = {
     "seasonfall":{"site":"curseforge","id":"1725686"},
     "stormcell":{"site":"curseforge","id":"1725678"},
     "autonomous-minecarts": {"site": "modrinth"},
+    "betterf3-spark-module": {"site": "modrinth"},
+    "tt20": {"site": "modrinth"},
 }
+
+def get_slugs():
+    return mods
